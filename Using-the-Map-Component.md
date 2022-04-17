@@ -10,6 +10,7 @@ Options for the Map component are
 * **zoom => Number** _(optionnal, default = 17) (Set the Map zoom at start)_
 * **userPos => [lat, long]** _(optionnal, default no icon) (Place a default icon to show the user position on the map + add an icon to reset map center on user position)_
 * **data => Array of Object** _(optionnal) (Place markers on the map) (Object schema => {id, title, content for popup, coords})_
+* **favourites => Array of Object** _(optionnal) (show the list of favourites places and add a button to center the map on it)
 
 When use for showing user position, _center_ and _userPos_ can have the same coords.
 
