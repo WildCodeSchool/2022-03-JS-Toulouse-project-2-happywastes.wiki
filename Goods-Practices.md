@@ -1,2 +1,8 @@
-Welcome to the 2022-03-JS-Toulouse-project-2-happywastes wiki!
+### Branch Naming:
 
+* Page creation / refactoring => page/page_name
+* Component creation / refactoring => component/name_of_componenent
+
+***
+
+### Component :
