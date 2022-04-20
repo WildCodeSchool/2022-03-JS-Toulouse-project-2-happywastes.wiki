@@ -1,0 +1,1 @@
+- Warning !! in react use relative paths not absolute paths
