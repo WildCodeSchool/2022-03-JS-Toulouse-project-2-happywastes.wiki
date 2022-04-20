@@ -6,3 +6,8 @@
 ***
 
 ### Component :
+`src/components/Name_of_component/Name_of_component.jsx`
+
+`src/components/Name_of_component/Name_of_component.scss`
+
+`...`
