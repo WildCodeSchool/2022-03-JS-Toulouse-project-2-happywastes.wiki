@@ -11,3 +11,5 @@
 `src/components/Name_of_component/Name_of_component.scss`
 
 `...`
+
+Warning !! in react use relative paths not absolute paths
